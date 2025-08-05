@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "ava3Chicharoo.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
